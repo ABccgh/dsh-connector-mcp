@@ -1,0 +1,19 @@
+{
+  "name": "@local/connector-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone stdio MCP servers exposing the read-only CK3 Wiki, PRTS and Steam toolsets to DSH Connectors",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/core": "2.2.0",
+    "@modelcontextprotocol/server": "2.2.0",
+    "zod": "4.6.6"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

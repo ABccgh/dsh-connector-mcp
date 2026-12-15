@@ -1,0 +1,9 @@
+# Runtime dependencies are installed from package.json (or vendored locally).
+node_modules/
+
+# Never commit credentials or machine-local state.
+.env
+.env.*
+.credentials.yaml
+.credentials.yaml.*
+*.log

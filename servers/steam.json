@@ -1,0 +1,11 @@
+{
+  "steamPath": "",
+  "extraLibraryPaths": [],
+  "webApi": "on",
+  "apiKeyEnv": "STEAM_API_KEY",
+  "trustSystemCa": "auto",
+  "storeCountry": "cn",
+  "storeLanguage": "schinese",
+  "requestTimeoutMs": 15000,
+  "maxListedApps": 200
+}

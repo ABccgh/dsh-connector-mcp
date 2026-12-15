@@ -1,0 +1,9 @@
+{
+  "source": "DSH 0.3.0-rc.2 app.asar",
+  "note": "Vendored for a standalone process; the bridge never imports these modules from app.asar at runtime.",
+  "packages": [
+    { "name": "@modelcontextprotocol/server", "version": "2.2.0", "license": "MIT" },
+    { "name": "@modelcontextprotocol/core", "version": "2.2.0", "license": "MIT" },
+    { "name": "zod", "version": "4.6.6", "license": "MIT" }
+  ]
+}
