@@ -8,7 +8,7 @@
 
 | serverName | 启动参数 | 工具 | 上游实现（vendored `lib/` 的来源） |
 |---|---|---|---|
-| `ck3wiki` | `server.mjs ck3wiki` | 12 个，`mcp__ck3wiki__ck3wiki_*` | [ABccgh/dsh-ck3-wiki](https://github.com/ABccgh/dsh-ck3-wiki) `0.3.0` @ `a2dd942f9570fea5f8255c2fdacc4be4591043ab` |
+| `ck3wiki` | `server.mjs ck3wiki` | 12 个，`mcp__ck3wiki__ck3wiki_*` | [ABccgh/dsh-ck3-wiki](https://github.com/ABccgh/dsh-ck3-wiki) `0.3.0` @ `12f4f51ba82c77aad1ee0f5c6b3cba0b3933fdd1` |
 | `prts` | `server.mjs prts` | 10 个，`mcp__prts__prts_*` | [ABccgh/dsh-prts](https://github.com/ABccgh/dsh-prts) `1.1.0` @ `b8d3eff4c13c98d90b586dfcf5cfeb98619ed5f4` |
 | `steam` | `server.mjs steam` | 14 个，`mcp__steam__steam_*` | [ABccgh/dsh-steam](https://github.com/ABccgh/dsh-steam) `0.3.0` @ `f67850c8009567c989edd035ad6d1b992c57e99e` |
 
