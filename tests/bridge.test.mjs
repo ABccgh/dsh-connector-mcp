@@ -5,10 +5,11 @@ import { startServer } from './harness.mjs'
 
 const EXPECTED = {
   ck3wiki: {
-    count: 9,
+    count: 12,
     names: [
       'ck3wiki_status', 'ck3wiki_search', 'ck3wiki_titles', 'ck3wiki_sections', 'ck3wiki_page',
       'ck3wiki_page_info', 'ck3wiki_links', 'ck3wiki_category', 'ck3wiki_recent_changes',
+      'ck3wiki_categories', 'ck3wiki_pages', 'ck3wiki_revision',
     ],
   },
   prts: {
@@ -67,7 +68,7 @@ test('MCP tool errors are returned as isError without killing the server', async
     assert.equal(failed.isError, true)
     assert.match(failed.content[0].text, /ck3wiki_page/)
     const listed = await client.request('tools/list', {})
-    assert.equal(listed.tools.length, 9)
+    assert.equal(listed.tools.length, 12)
   } finally {
     await client.close()
   }

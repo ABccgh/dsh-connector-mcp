@@ -8,7 +8,7 @@
 
 | serverName | 启动参数 | 工具 | 上游实现（vendored `lib/` 的来源） |
 |---|---|---|---|
-| `ck3wiki` | `server.mjs ck3wiki` | 9 个，`mcp__ck3wiki__ck3wiki_*` | [ABccgh/dsh-ck3-wiki](https://github.com/ABccgh/dsh-ck3-wiki) `0.2.0` @ `e6478f370546ae5a714f3da87f31a31868eacc74` |
+| `ck3wiki` | `server.mjs ck3wiki` | 12 个，`mcp__ck3wiki__ck3wiki_*` | [ABccgh/dsh-ck3-wiki](https://github.com/ABccgh/dsh-ck3-wiki) `0.3.0` @ `a2dd942f9570fea5f8255c2fdacc4be4591043ab` |
 | `prts` | `server.mjs prts` | 10 个，`mcp__prts__prts_*` | [ABccgh/dsh-prts](https://github.com/ABccgh/dsh-prts) `1.1.0` @ `b8d3eff4c13c98d90b586dfcf5cfeb98619ed5f4` |
 | `steam` | `server.mjs steam` | 14 个，`mcp__steam__steam_*` | [ABccgh/dsh-steam](https://github.com/ABccgh/dsh-steam) `0.3.0` @ `f67850c8009567c989edd035ad6d1b992c57e99e` |
 
@@ -81,7 +81,7 @@ Key 可放在 DSH 凭据存储的 `STEAM_API_KEY` 引用、DSH 启动环境或�
 npm test
 ```
 
-`tests/bridge.test.mjs` 使用独立实现的最小 stdio JSON-RPC 客户端，覆盖：三种服务的工具数量（9/10/14）与名称、MCP 发现结果逐项等于原定义、错误返回、未知工具、stdin EOF 正常退出，以及 Steam 哨兵密钥不会出现在工具输出、stdout 或 stderr。
+`tests/bridge.test.mjs` 使用独立实现的最小 stdio JSON-RPC 客户端，覆盖：三种服务的工具数量（12/10/14）与名称、MCP 发现结果逐项等于原定义、错误返回、未知工具、stdin EOF 正常退出，以及 Steam 哨兵密钥不会出现在工具输出、stdout 或 stderr。
 
 ## 更新 vendored 实现
 
